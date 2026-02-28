@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Cormorant Garamond", ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+  
+  --color-spa-bg: #FDFBF7;
+  --color-spa-olive: #4A0E17;
+  --color-spa-olive-light: #6A1A24;
+  --color-spa-brown: #B59A72;
+  --color-spa-sand: #EAE3D9;
+}
+
+body {
+  background-color: var(--color-spa-bg);
+  color: #2c2c2c;
+  font-family: var(--font-sans);
+}
+
+h1, h2, h3, h4, h5, h6, .font-serif {
+  font-family: var(--font-serif);
+}
